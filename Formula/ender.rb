@@ -1,30 +1,30 @@
 class Ender < Formula
   desc "Minecraft instances, mods and servers from the command line"
   homepage "https://github.com/fatlard1993/ender-launcher"
-  version "0.4.5"
+  version "0.4.6"
   license "MIT"
 
   on_macos do
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.5/ender-darwin-arm64"
-      sha256 "400bcbfaf04e957fb0b3e36ad7e1255065767ec6c17d396648e62f03764e5d80"
+      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.6/ender-darwin-arm64"
+      sha256 "d23be843ce98c6d5db0fffe93d4bee51d6f5883b5fbc190e273ddadabcd61d5d"
     end
     on_intel do
-      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.5/ender-darwin-x64"
-      sha256 "3ab0de2369017a7d7d95754884dd9e98462fa82365d6cc4a894de11681c77be9"
+      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.6/ender-darwin-x64"
+      sha256 "0a3c368763792be93700327b8d840f703aeba9d629cf2598b50ba012aaeec6e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.5/ender-linux-arm64"
-      sha256 "2dc6d41b6229a77eef04c2d6ef9dfa07ae4a3993c262b08af38fbfbc5a68eb5c"
+      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.6/ender-linux-arm64"
+      sha256 "9fef3434ec451583060f8199147ce3ddccb608c5d3d2d00caca3283f35d19231"
     end
     on_intel do
-      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.5/ender-linux-x64"
-      sha256 "1b5595b577fcf7199877ed6b11b26eecf1dc1cefd6a79e87ddd5770f12564212"
+      url "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.6/ender-linux-x64"
+      sha256 "6057bb0ded0658b2a51b4a5b92d58bcc47c6a9326245a013f3dc8611a18c9113"
     end
   end
 
